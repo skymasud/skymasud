@@ -61,7 +61,7 @@ Most of my work lives in private repositories, so this page is the short version
 ## Activity
 
 <div align="center">
-  <picture><img src="activity.svg" width="100%" alt="activity over the last 12 months" /></picture>
+  <picture><img src="activity-3d.svg" width="100%" alt="activity over the last 12 months" /></picture>
 </div>
 
 <br/>
