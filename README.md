@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Sky%20Masud&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Md.%20Mosharraf%20Hossain%20Masud&descSize=20&descAlignY=58" alt="header" />
+<picture><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Sky%20Masud&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Md.%20Mosharraf%20Hossain%20Masud&descSize=20&descAlignY=58" alt="header" /></picture>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=720&lines=Software+Development;Networking+Research+%26+Engineering;ISP+Billing+%C2%B7+IPTV+%C2%B7+Web+Hosting;Linux+servers+that+stay+online" alt="typing" />
+<picture><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=720&lines=Software+Development;Networking+Research+%26+Engineering;ISP+Billing+%C2%B7+IPTV+%C2%B7+Web+Hosting;Linux+servers+that+stay+online" alt="typing" /></picture>
 
 <h3><i>Where Technology Meets Connectivity: The Journey of a Dedicated Systems Engineer</i></h3>
 
 <a href="https://orcid.org/0009-0008-1724-3419"><img src="https://img.shields.io/badge/ORCID-0009--0008--1724--3419-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="orcid" /></a>
-<img src="https://img.shields.io/badge/In%20tech%20since-2006-7c3aed?style=for-the-badge" alt="since 2006" />
-<img src="https://img.shields.io/badge/Based%20in-Bangladesh-0f766e?style=for-the-badge" alt="location" />
+<picture><img src="https://img.shields.io/badge/In%20tech%20since-2006-7c3aed?style=for-the-badge" alt="since 2006" /></picture>
+<picture><img src="https://img.shields.io/badge/Based%20in-Bangladesh-0f766e?style=for-the-badge" alt="location" /></picture>
 
 </div>
 
@@ -55,19 +55,19 @@ Most of my work lives in private repositories, so this page is the short version
 ## Toolbox
 
 <p>
-  <img src="https://skillicons.dev/icons?i=linux,ubuntu,bash,powershell,nodejs,ts,react,rust,python,php,mysql,docker,git,github,androidstudio,kotlin&theme=dark" alt="skills" />
+  <picture><img src="https://skillicons.dev/icons?i=linux,ubuntu,bash,powershell,nodejs,ts,react,rust,python,php,mysql,docker,git,github,androidstudio,kotlin&theme=dark" alt="skills" /></picture>
 </p>
 
 ## Activity
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=skymasud&theme=tokyonight&hide_border=true&background=0D1117" alt="streak" />
+  <picture><img src="https://github-readme-streak-stats.herokuapp.com/?user=skymasud&theme=tokyonight&hide_border=true&background=0D1117" alt="streak" /></picture>
 </div>
 
 <br/>
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" alt="footer" />
+<picture><img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" alt="footer" /></picture>
 
 </div>
