@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-label="420 contributions in the last year">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-label="421 contributions in the last year">
 <defs>
 <radialGradient id="bg" cx=".68" cy=".62" r=".85"><stop offset="0" stop-color="#123448"/><stop offset=".5" stop-color="#0a1823"/><stop offset="1" stop-color="#050a10"/></radialGradient>
 <linearGradient id="beam" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#9beaff" stop-opacity=".95"/><stop offset="1" stop-color="#9beaff" stop-opacity="0"/></linearGradient>
@@ -28,7 +28,7 @@ text{font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif}
 <g class="sw"><rect x="0" y="-60" width="170" height="700" fill="url(#sweep)" transform="skewX(-18)"/></g>
 <circle class="dot" cx="38" cy="43" r="6" fill="#34d399" filter="url(#glow)"/>
 <text class="t" x="56" y="53">Always building</text><text class="s" x="56" y="78">The last 12 months, one block per day</text>
-<g transform="translate(690,50)"><text class="n" text-anchor="end">35</text><text class="k" text-anchor="end" y="20">ACTIVE DAYS</text></g><g transform="translate(830,50)"><text class="n" text-anchor="end">8</text><text class="k" text-anchor="end" y="20">BEST STREAK</text></g><g transform="translate(966,50)"><text class="n" text-anchor="end">420</text><text class="k" text-anchor="end" y="20">CONTRIBUTIONS</text></g>
+<g transform="translate(966,52)"><text class="n" text-anchor="end">421</text><text class="k" text-anchor="end" y="20">CONTRIBUTIONS IN 12 MONTHS</text></g>
 </g>
 <rect x=".5" y=".5" width="999" height="559" rx="20" fill="none" stroke="#38bdf8" stroke-opacity=".35"/>
 </svg>
