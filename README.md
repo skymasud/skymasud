@@ -12,6 +12,10 @@
 
 </div>
 
+<div align="center">
+<picture><img src="https://ghchart.rshah.org/38d37a/skymasud" width="100%" alt="activity over the last year" /></picture>
+</div>
+
 <br/>
 
 I build the software and run the networks that keep internet service providers online: **billing platforms**, **monitoring tools**, **IPTV**, **Linux server tooling** and **Android apps** for customers and field teams. I also research networking and publish under ORCID.
