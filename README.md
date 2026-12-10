@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Sky%20Masud&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Md.%20Mosharraf%20Hossain%20Masud&descSize=20&descAlignY=58" alt="header" /></picture>
+<picture><img src="profile-3d.svg" width="100%" alt="Sky Masud - Md. Mosharraf Hossain Masud" /></picture>
 
 <picture><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=720&lines=Software+Development;Networking+Research+%26+Engineering;ISP+Billing+%C2%B7+IPTV+%C2%B7+Web+Hosting;Linux+servers+that+stay+online" alt="typing" /></picture>
 
